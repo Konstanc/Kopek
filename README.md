@@ -1,0 +1,2 @@
+# Kopek
+Personal finance tracker
